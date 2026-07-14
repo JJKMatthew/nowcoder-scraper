@@ -1,0 +1,330 @@
+{
+  "paper_id": "67115327",
+  "url": "https://www.nowcoder.com/exam/test/97069553/detail?pid=67115327",
+  "title": "2026年-华为-04月22号AI岗",
+  "company": "",
+  "total_questions": 22,
+  "duration_minutes": 120,
+  "questions": [
+    {
+      "question_id": "11669883",
+      "question_type": "single_choice",
+      "title": "某运营商构建网络配置命令、设备运行日志、故障案例一体化检索系统，文本中包含大量命令行（如display interface、ip route）、MAC/IP地址、端口编号、VLAN ID、OID等结构化内容。",
+      "options": [
+        "对命令行、IP、MAC、端口等增加专用词表，按命令块/日志条目切分，使用通信领域微调 Embedding",
+        "全部文本统一小写并去除符号，避免分词异常",
+        "直接按固定长度切分，使用通用分词与通用 Embedding",
+        "只使用关键词 BM25 检索，不使用 Embedding"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669884",
+      "question_type": "single_choice",
+      "title": "在大模型指令微调实验中，研究人员对比了3种训练数据配比（纯指令、指令+多轮对话、指令+知识）下的模型响应准确率，需直观展示不同配比的准确率差异并便于组间对比，最适合的可视化图表是（ ）",
+      "options": [
+        "分组柱状图",
+        "雷达图",
+        "饼图",
+        "直方图"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669885",
+      "question_type": "single_choice",
+      "title": "牛顿迭代法的迭代公式为",
+      "options": [
+        "$x_{n+1}=x_n - f(x_n)/f'(x_n)$",
+        "$x_{n+1}=x_n - f(x_n)$",
+        "$x_{n+1}=x_n + f(x_n)/f'(x_n)$",
+        "$x_{n+1}=x_n - f'(x_n)/f(x_n)$"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669886",
+      "question_type": "single_choice",
+      "title": "张量并行（TP）主要用于解决单卡显存无法容纳单个模型层权重的问题，其切分逻辑是？",
+      "options": [
+        "按优化器状态切分，不同GPU维护不同的优化器状态",
+        "按网络层深度切分，不同层放在不同GPU上",
+        "按批次大小切分，不同样本放在不同GPU上",
+        "按矩阵运算的维度切分，同一层内的权重被拆分到不同GPU上"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669887",
+      "question_type": "single_choice",
+      "title": "下列哪个矩阵一定是可逆的？",
+      "options": [
+        "对称矩阵",
+        "行列式为零的矩阵",
+        "单位矩阵",
+        "所有元素都为零的矩阵"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669888",
+      "question_type": "single_choice",
+      "title": "在多轮对话推理系统中，如果GPU/NPU显存已满但仍有新的token需要生成，系统通常采用什么策略？",
+      "options": [
+        "将部分KV Cache swap到CPU或进行recomputation",
+        "自动降低模型精度",
+        "重启服务器",
+        "直接杀掉进程"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669889",
+      "question_type": "single_choice",
+      "title": "在部署阶段（Inference），将卷积层（Convolution）与批归一化层（Batch Normalization, BN）进行融合（Folding）是各大编译器的标配操作。以下关于 Conv+BN 融合的描述中，最准确的是",
+      "options": [
+        "融合是为了让 BN 的梯度能更快反向传播到 Conv 层，从而加速推理。",
+        "融合是一种纯代数等价变换，在模型编译期（Offline）就将 BN 的缩放和偏移参数直接吸收到 Conv 的权重和偏置中，运行时完全没有 BN 的开销。",
+        "融合是在运行时（Runtime）将 BN 的均值和方差传入 Conv 的底层算子中并行计算。",
+        "Conv+BN 融合会轻微改变模型的输出精度，因为融合后的算子无法使用 Tensor Core 加速。"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669890",
+      "question_type": "single_choice",
+      "title": "在流水线并行（Pipeline Parallel）中，一个模型被切分为多个 Stage，分布在不同 GPU 上。当某些 GPU 在等待上游 Stage 的计算结果时出现空闲，这种现象被称为？",
+      "options": [
+        "Pipeline Bubble",
+        "显存碎片",
+        "GPU Context Switch",
+        "网络拥塞"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669891",
+      "question_type": "single_choice",
+      "title": "在层次聚类分析（HAC）中，以下哪一种方法是用于定义簇间距离的常见方式？",
+      "options": [
+        "Expectation-Maximization",
+        "K-means",
+        "DBSCAN",
+        "Complete Linkage"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669892",
+      "question_type": "single_choice",
+      "title": "某多分类任务中，类别A有1000个样本，类别B有10个样本。若使用Micro - F1计算，主要反映的是哪个类别的性能？",
+      "options": [
+        "两者权重相同",
+        "取决于具体的F1计算公式",
+        "类别B",
+        "类别A"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669893",
+      "question_type": "single_choice",
+      "title": "在PyTorch 中，以下哪个函数用于执行优化器的一步更新",
+      "options": [
+        "optimizer.zero_grad()",
+        "optimizer.backward()",
+        "optimizer.step()",
+        "optimizer.update()"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669894",
+      "question_type": "single_choice",
+      "title": "工程师需要计算一个复杂函数 $f(x)$ 在区间 $[0,1]$ 上的定积分 $\\int_{0}^{1} f(x)\\,dx$。以下关于蒙特卡洛积分与黎曼积分的对比，说法正确的是？",
+      "options": [
+        "蒙特卡洛积分仅适用于低维积分问题，高维时应使用黎曼积分",
+        "蒙特卡洛积分的收敛速度为 $O(N^{-2})$，黎曼积分（等距划分）为 $O(N^{-1})$",
+        "蒙特卡洛积分的计算复杂度远低于黎曼积分，因此总是首选",
+        "蒙特卡洛积分的收敛速度为 $O(N^{-1/2})$，黎曼积分（等距划分）为 $O(N^{-2})$"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669895",
+      "question_type": "single_choice",
+      "title": "适合高维稀疏向量相似度计算的是？",
+      "options": [
+        "余弦相似度",
+        "切比雪夫距离",
+        "欧氏距离",
+        "曼哈顿距离"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669896",
+      "question_type": "single_choice",
+      "title": "Transformer的编码器-解码器注意力（Encoder-Decoder Attention）中，查询（Query）来自哪里？",
+      "options": [
+        "输入序列",
+        "解码器的上一层的输出",
+        "位置编码",
+        "编码器的输出"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669897",
+      "question_type": "single_choice",
+      "title": "给定两个向量 $\\mathbf{a}=[1,2,3]$ 和 $\\mathbf{b}=[4,5,6]$，他们余弦相似度为",
+      "options": [
+        "1.0",
+        "0.87",
+        "0.97",
+        "0.67"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669898",
+      "question_type": "multi_choice",
+      "title": "多模态大模型中，常见的视觉-语言连接器（Connector）包括？",
+      "options": [
+        "MLP（多层感知机）",
+        "线性投影层（Linear Projection）",
+        "卷积池化层",
+        "Q-Former"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669899",
+      "question_type": "multi_choice",
+      "title": "适用于机器学习中度量两个特征向量的相似度的有?",
+      "options": [
+        "欧氏距离",
+        "余弦相似度",
+        "汉明距离",
+        "KL散度"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669900",
+      "question_type": "multi_choice",
+      "title": "设 $X_{1},\\ldots,X_{n}\\sim N(\\mu,\\sigma^{2})$，下面正确的有",
+      "options": [
+        "$\\mu$ 的MLE是样本均值 $\\bar{X}$",
+        "$\\mu$ 的MLE是无偏的",
+        "$\\sigma^{2}$ 的MLE是 $(1/n)\\sum(X_{i}-\\bar{X})^{2}$",
+        "$\\sigma^{2}$ 的MLE是无偏的"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669901",
+      "question_type": "multi_choice",
+      "title": "以下关于反向传播计算效率的说法正确的是?",
+      "options": [
+        "反向传播的计算量大约是前向传播的2倍",
+        "符号微分跟数值微分是两种计算体系，在一个模型训练时只能使用其中一种",
+        "反向传播需要存储所有中间层的激活值，因此显存消耗大",
+        "相比于数值微分，符号微分计算梯度的速度快"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669902",
+      "question_type": "multi_choice",
+      "title": "你维护的在线问答服务（vLLM）在晚高峰出现：TTFT从0.9s升到2.4s、decode tokens/s基本不变、平均输入长度从700升到2200、GPU利用率接近满载。你本班次可立即执行哪些动作？",
+      "options": [
+        "对超长输入先走“摘要压缩链路”，再送主模型",
+        "增大temperature到1.2",
+        "把max_new_tokens从512调到1024",
+        "开启/优化prefix cache（固定system prompt场景）"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669903",
+      "question_type": "programming",
+      "title": "小红正在分析一个用于智能体推理的决策树。树上的每个节点都记录了一个整数分值，表示模型在这一层做出某个选择时带来的偏移量。\n\n\n\t如果一条路径同时满足下面三个条件，小红就把它称为一条平衡路径：\n\n\n\t1. 路径可以从树中的任意节点开始；\n\n\t2. 从起点出发后，每一步都只能走向当前节点的左子节点或右子节点，也就是说整条路径必须始终向下延伸，不能回到父节点，也不能分叉；\n\n\t3. 路径上所有节点的分值之和恰好为 0，并且这条路径包含的节点个数至少为 2。\n\n\n\t现在给定这棵二叉树的层序遍历结果，请你帮助小红统计这棵树中一共有多少条平衡路径。",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11669905",
+      "question_type": "programming",
+      "title": "小红正在给一套网络安全智能体做离线回放分析。系统会把每个基站在某一时刻采集到的异常流量记录成一个点，包含它的坐标、时间戳、负载值以及服务用户数。\n\n\n\t如果两个基站的曼哈顿距离不超过给定阈值 `dist`，小红就认为它们在空间上可以直接联动。\n\n\n\t对任意一个基站，若把它自己以及所有与它直接联动的基站的负载值 `w` 全部加起来，得到的总和不小于 `Wthreshold`，那么这个基站会被标记为一个关键节点。\n\n\n\t接下来，小红只关心关键节点之间的异常传播。若两个关键节点本身可以直接联动，并且前者的时间戳严格小于后者，那么异常流量可以从前者传到后者。若两者时间戳相同，则它们之间不能建立传播方向。\n\n\n\t一条传播链需要由若干个关键节点通过上述有向关系依次连接而成，因此它至少要包含一条有效链路。传播链的规模定义为链上所有节点的服务用户数 `Users` 之和。\n\n\n\t请你帮助小红计算，在所有可能形成的传播链中，规模最大的那一条能覆盖多少用户。",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    }
+  ]
+}

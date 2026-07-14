@@ -1,0 +1,330 @@
+{
+  "paper_id": "64093122",
+  "url": "https://www.nowcoder.com/exam/test/97070600/detail?pid=64093122",
+  "title": "2025年秋招-华为-9月17号AI岗",
+  "company": "",
+  "total_questions": 22,
+  "duration_minutes": 0,
+  "questions": [
+    {
+      "question_id": "11431466",
+      "question_type": "single_choice",
+      "title": "设总体 X 服从 Poisson(λ)，P(X=a)=λ^a e^{-λ}/a!，从中抽取独立样本 X1,…,Xn。则 λ 的极大似然估计是（）。",
+      "options": [
+        "1/(n-1) Σ_{i=1..n} (Xi - X̄)^2",
+        "1/n Σ_{i=1..n} (Xi^2)",
+        "max(X1,…,Xn)",
+        "1/n Σ_{i=1..n} (Xi)"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431467",
+      "question_type": "single_choice",
+      "title": "在神经网络中，反向传播算法的主要作用是（）。",
+      "options": [
+        "随机初始化权重参数",
+        "增加网络深度",
+        "根据损失函数的梯度更新参数",
+        "计算训练集损失的平均值"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431468",
+      "question_type": "single_choice",
+      "title": "在集成学习的 Stacking 中，第二层模型（Meta-Model）的作用是（）。",
+      "options": [
+        "将基模型的预测作为输入，学习其组合方式",
+        "对基模型预测做简单加权平均",
+        "优化各基模型的参数",
+        "对基模型预测进行特征组合"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431469",
+      "question_type": "single_choice",
+      "title": "设 θ 的无偏估计量为 θ̂，其在一组样本下的值为 z。下列正确的是（）。",
+      "options": [
+        "θ̂ 是 θ 的组合估计",
+        "E[θ̂] = z",
+        "θ = z",
+        "估计量 θ̂ 不存在系统性误差"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431470",
+      "question_type": "single_choice",
+      "title": "二元逻辑回归已训练参数 w=[0.5, -1.0], b=-1.0。对输入 x=[2,1]，P(y=1|x) 最接近（）。",
+      "options": [
+        "0.27",
+        "0.43",
+        "0.56",
+        "0.60"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431471",
+      "question_type": "single_choice",
+      "title": "给定点 A(0,0), B(1,1), C(6,5), D(7,6)，K-means（k=2，欧氏距离），初始中心 (2,2) 与 (8,8)。一次“分配–更新”后新中心为（）。",
+      "options": [
+        "(0.0,0.0) (6.5,5.5)",
+        "(0.5,0.5) (6.0,5.0)",
+        "(0.5,0.5) (6.5,5.5)",
+        "(3.5,3.5) (4.0,4.0)"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431472",
+      "question_type": "single_choice",
+      "title": "关于监督/无监督/半监督/强化学习，下列正确的是（）。",
+      "options": [
+        "半监督学习结合少量标注与大量未标注数据，降成本并提性能",
+        "强化学习依赖带标签数据最小化预测误差",
+        "无监督学习预测离散标签，常用于分类",
+        "监督学习通过环境奖励训练智能体"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431473",
+      "question_type": "single_choice",
+      "title": "指数分布相关说法，错误的是（）。",
+      "options": [
+        "泊松过程的相邻到达时间服从指数分布",
+        "指数分布的期望与方差相等",
+        "概率密度在定义域内单调递减",
+        "具有无记忆性"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431474",
+      "question_type": "single_choice",
+      "title": "为缓解深层网络的梯度消失，以下激活函数更有效的是（）。",
+      "options": [
+        "Softmax",
+        "Tanh",
+        "ReLU",
+        "Sigmoid"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431475",
+      "question_type": "single_choice",
+      "title": "某 LLM 服务分为 Prefill 与 Decode 两阶段。\n\n\n\t现在有两个典型的请求\n\n\n\t请求A(代码生成)：提示prompt很长，包含大量上下文代码(2000 tokens)，但期望生成的代码片段较短。\n\n请求B(多轮对话)：提示很短，只是用户的最新一句话(20tokens)，但需要生成一段较长的回复(500tokens)，且此时对话历史已有1500tokens。\n\n\n\n基于对现代GPU架构和Transformer推理机制的理解，以下哪个判断是正确的？",
+      "options": [
+        "请求A瓶颈在 Decode，因为逻辑复杂",
+        "请求B瓶颈在 Prefill，因为需快速响应",
+        "请求A主要受 GPU 计算单元吞吐决定；请求B主要受 HBM 带宽决定",
+        "优化请求B延迟最有效是用 INT4 量化以减少 Decode 算量"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431476",
+      "question_type": "single_choice",
+      "title": "下列方法中未考虑先验分布的是（）。",
+      "options": [
+        "贝叶斯分类器",
+        "最大后验估计",
+        "最大似然估计",
+        "贝叶斯学习"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431477",
+      "question_type": "single_choice",
+      "title": "为减少数值计算中的舍入误差，有效的方法是（）。",
+      "options": [
+        "增加迭代次数",
+        "简化模型",
+        "增大步长",
+        "使用更高精度的浮点数"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431478",
+      "question_type": "single_choice",
+      "title": "自回归文本生成中，每步计算的正确描述是（）。",
+      "options": [
+        "只需计算当前 Query，不需 Key/Value",
+        "第一个 token 后其余 token 可完全并行",
+        "通常使用 KV 缓存保存已算 Key/Value，避免重算历史",
+        "每个新 token 都要重算所有历史隐状态"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431479",
+      "question_type": "single_choice",
+      "title": "混合精度训练中引入“损失缩放”的主要原因是（）。",
+      "options": [
+        "加速前向矩阵乘法",
+        "防止低精度下梯度下溢为零",
+        "降低权重更新的数值噪声",
+        "减少反向激活的内存"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431480",
+      "question_type": "single_choice",
+      "title": "已知真值 a=100，近似值 a*=50，则相对误差为（）。",
+      "options": [
+        "-0.5",
+        "1",
+        "50",
+        "-50"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431482",
+      "question_type": "multi_choice",
+      "title": "16. 在数值计算中，以下关于误差的叙述中，正确的有（多选）。",
+      "options": [
+        "相对误差小则绝对误差一定小",
+        "误差常定义为近似值与真值之差的绝对值",
+        "截断误差源于对无穷过程的有限近似",
+        "有效数字位数越多精度越高"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431483",
+      "question_type": "multi_choice",
+      "title": "截断误差与舍入误差的区别，正确表述有（多选）。",
+      "options": [
+        "两者均可完全消除",
+        "舍入误差源于有限精度表示",
+        "截断误差源于有限步近似无穷过程",
+        "迭代法中常见：截断误差随迭代减小，舍入误差随迭代累积"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431484",
+      "question_type": "multi_choice",
+      "title": "关于 Transformer 架构组件，准确的是（多选）。",
+      "options": [
+        "正弦位置编码是专为相对位置设计",
+        "多头注意力将 Q/K/V 投影到多子空间学习不同依赖",
+        "FFN 为序列每个位置学习独立一套权重",
+        "RMSNorm 省略减均值，仅按均方根归一并线性缩放"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431485",
+      "question_type": "multi_choice",
+      "title": "在分布式训练中，all-reduce 在以下场景更倾向用 reduce-scatter + all-gather 实现（多选）。",
+      "options": [
+        "短序列",
+        "大 batch size",
+        "长序列",
+        "低带宽"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431486",
+      "question_type": "multi_choice",
+      "title": "三个点 (1,3)、(2,6)、(3,11)，用二次多项式 P(x)=ax^2+bx+c 拟合（要求过前两个点，且对第三点的误差平方最小）。下列正确的是（多选）。",
+      "options": [
+        "a=1",
+        "b=0",
+        "与第三个点的误差为0",
+        "c=2"
+      ],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431496",
+      "question_type": "programming",
+      "title": "给定三个正整数 n、m、h（均小于 100），构造如下数据并计算结果。\n\t\n\t\n\t\t数据构造规则：\n\t\t\n\t\t\t\n\t\t\t\t输入特征矩阵 X 为 n×m 的全 1 矩阵。\n\t\t\t\n\t\t\t\n\t\t\t\t三个权重矩阵 W1、W2、W3 均为 m×h 的“上三角全 1”矩阵（按行列索引在主对角线及其上方位置为 1，其余为 0；当 m≠h 时视为按行列索引的上三角扩展）。\n\t\t\t\n\t\t\t\n\t\t\t\t令 Q=X·W1，K=X·W2，V=X·W3；计算 S=(Q·K^T)/sqrt(h)。\n\t\t\t\n\t\t\t\n\t\t\t\tsoftmax 按行做“归一化”：对任意行向量 r，softmax(r) 的每个元素等于该元素除以本行所有元素之和。\n\t\t\t\n\t\t\t\n\t\t\t\tY=softmax(S)·V。\n\t\t\t\n\t\t\n\t\n\t\n\t\t输出要求：求矩阵 Y 所有元素的和，四舍五入到整数后输出。",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    },
+    {
+      "question_id": "11431497",
+      "question_type": "programming",
+      "title": "你在为一门极少见的语言做专用分词。语言学家给出了一个“小词典”，每个条目都有一个分值，表示该词单独成词的合理性强弱。\n\n同时，还收集了“相邻词对”的转移加分：当上一个词与下一个词按某种搭配出现时，整体会多（或少）一些分数。\n\n你的目标是在给定的连续小写字母串中，切分出一条完整的词序列，使“词典分+转移加分”的总和最大。如果无法用词典完全覆盖整串，则输出0。",
+      "options": [],
+      "answer": "",
+      "analysis": "",
+      "tags": [],
+      "raw_html": ""
+    }
+  ]
+}

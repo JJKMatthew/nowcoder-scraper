@@ -1,0 +1,28 @@
+# 牛客网真题爬虫配置文件
+# 请填写你的登录 Cookie 和目标试卷 URL
+
+# Cookie 字符串（浏览器 F12 → Application → Cookies → 复制所有 Cookie）
+# 支持两种格式:
+#   1. 完整 Cookie 字符串: "NOWCODERUID=xxx; JSESSIONID=xxx; ..."
+#   2. 键值对字典
+cookies: "NOWCODERCLINETID=DAC85067D57303B2B45D7344D4456F86; NOWCODERUID=5f40318f45684a2da9c8f22703e85201; csrfToken=PV_AvuQoMChnEuwPKH8oDkRQ; SERVERID=dae94e915706b07e6b014395f8cd53c7|1779766700|1779764838; SERVERCORSID=dae94e915706b07e6b014395f8cd53c7|1779766700|1779764838; t=D4475C08145C4A2A293E5FCF61765316"
+
+# 请求间隔（秒），会在 [base, base*2] 范围内随机
+request_delay: 4.0
+
+# 最大重试次数
+max_retries: 3
+
+# 目标试卷 URL 列表
+papers:
+  - "https://www.nowcoder.com/exam/test/97069553/detail?pid=67115327"
+  - "https://www.nowcoder.com/exam/test/97070600/detail?pid=64093122"
+  
+# 示例:
+#   - https://www.nowcoder.com/exam/complete?paperId=12345
+#   - https://www.nowcoder.com/exam/test?paperId=67890
+
+# 输出设置
+output:
+  raw_dir: output/raw
+  report_dir: output/reports
